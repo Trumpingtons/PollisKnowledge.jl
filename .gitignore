@@ -1,3 +1,4 @@
 /Manifest.toml
 /scripts/
 *.tar.gz
+.DS_Store
