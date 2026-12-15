@@ -44,7 +44,8 @@ published book has cover (its file, see `cover`), cover_from (where its authors 
 publisher's page, where the printed book is sold). A book the Library of Congress catalogues has its subject
 headings as subject, with subject_from = "LCSH", and lccn, the number of its record (lccn.loc.gov/<lccn>), which its
 classification in PollisReferences.jl comes from; record_edition names the edition of the record when it is not that
-of the text.
+of the text. A book has shelf, the group the Knowledge Base shows its card in, and, when it gives its algorithms in
+code, code, the language of that code ("Julia").
 """
 catalogue() = CATALOGUE
 

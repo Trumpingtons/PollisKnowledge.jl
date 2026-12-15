@@ -14,10 +14,14 @@ PK.cover("algorithms_for_decision_making")       # the path of its cover
 
 | Id | Text | Type | Authors | Licence | As kept |
 |---|---|---|---|---|---|
-| `dive_into_deep_learning` | Dive into Deep Learning, release 1.0.3 | Book | Zhang, Lipton, Li and Smola | CC BY-SA 4.0 | Its Markdown sources, one file a section, without code: the text of the PyTorch tabs kept, cross-references and citations in words, figures as their captions |
 | `probabilistic_machine_learning` | Probabilistic Machine Learning: An Introduction, draft of 2025-04-18 | Book | Murphy | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
+| `probabilistic_machine_learning_advanced` | Probabilistic Machine Learning: Advanced Topics, draft of 2025-12-10 | Book | Murphy | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
+| `dive_into_deep_learning` | Dive into Deep Learning, release 1.0.3 | Book | Zhang, Lipton, Li and Smola | CC BY-SA 4.0 | Its Markdown sources, one file a section, without code: the text of the PyTorch tabs kept, cross-references and citations in words, figures as their captions |
+| `understanding_deep_learning` | Understanding Deep Learning, release 5.0.3 | Book | Prince | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
+| `natural_language_processing` | Natural Language Processing, draft of 2018-11-13 | Book | Eisenstein | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
 | `algorithms_for_optimization` | Algorithms for Optimization, Second Edition, preview | Book | Kochenderfer and Wheeler | CC BY-NC-ND 4.0 | The PDF of its authors, unchanged |
 | `algorithms_for_decision_making` | Algorithms for Decision Making | Book | Kochenderfer, Wheeler and Wray | CC BY-NC-ND 4.0 | The PDF of its authors, unchanged |
+| `reinforcement_learning` | Reinforcement Learning: An Introduction, Second Edition | Book | Sutton and Barto | CC BY-NC-ND 2.0 | The PDF of its authors, unchanged |
 | `algorithms_for_validation` | Algorithms for Validation | Book | Kochenderfer, Katz, Corso and Moss | CC BY-NC-ND 4.0 | The PDF of its authors, unchanged |
 | `julia_dynamism_and_performance` | Julia: Dynamism and Performance Reconciled by Design, Proceedings of the ACM on Programming Languages, 2018 | Article | Bezanson, Chen, Chung, Karpinski, Shah, Vitek and Zoubritzky | CC BY 4.0 | The published PDF, unchanged |
 | `julia_subtyping` | Julia Subtyping: A Rational Reconstruction, Proceedings of the ACM on Programming Languages, 2018 | Article | Zappa Nardelli, Belyakova, Pelenitsyn, Chung, Bezanson and Vitek | CC BY 4.0 | The published PDF, unchanged |
@@ -80,15 +84,19 @@ The algorithms of Algorithms for Optimization, Algorithms for Decision Making an
 
 ## The Printed Books
 
-These books are open because their authors made them so. Each is also a printed book, and Pollis shows its cover, as its authors show it on its page, with its title, edition, authors, publisher and year, a link to the authors' page and one to the publisher's, where it is sold:
+These books are open because their authors made them so. Each is also a printed book, and Pollis shows its cover, as its authors show it on its page, on the shelf of its subject, with its title, edition, authors, publisher and year, the language of its code when it gives its algorithms in code, a link to the authors' page and one to the publisher's, where it is sold:
 
-| Book | Authors' page | Publisher |
-|---|---|---|
-| Dive into Deep Learning | [d2l.ai](https://d2l.ai) | [Cambridge University Press](https://www.cambridge.org/9781009389433) |
-| Probabilistic Machine Learning: An Introduction | [probml.github.io](https://probml.github.io/pml-book/book1.html) | [MIT Press](https://mitpress.mit.edu/9780262046824/probabilistic-machine-learning/) |
-| Algorithms for Optimization | [algorithmsbook.com](https://algorithmsbook.com/optimization/) | [MIT Press](https://mitpress.mit.edu/9780262058162/algorithms-for-optimization/) |
-| Algorithms for Decision Making | [algorithmsbook.com](https://algorithmsbook.com/decisionmaking/) | [MIT Press](https://mitpress.mit.edu/9780262047012/algorithms-for-decision-making/) |
-| Algorithms for Validation | [algorithmsbook.com](https://algorithmsbook.com/validation/) | [MIT Press](https://mitpress.mit.edu/9780262056014/algorithms-for-validation/) |
+| Book | Shelf | Authors' page | Publisher |
+|---|---|---|---|
+| Probabilistic Machine Learning: An Introduction | Machine Learning | [probml.github.io](https://probml.github.io/pml-book/book1.html) | [MIT Press](https://mitpress.mit.edu/9780262046824/probabilistic-machine-learning/) |
+| Probabilistic Machine Learning: Advanced Topics | Machine Learning | [probml.github.io](https://probml.github.io/pml-book/book2.html) | [MIT Press](https://mitpress.mit.edu/9780262048439/probabilistic-machine-learning/) |
+| Dive into Deep Learning | Deep Learning | [d2l.ai](https://d2l.ai) | [Cambridge University Press](https://www.cambridge.org/9781009389433) |
+| Understanding Deep Learning | Deep Learning | [udlbook.github.io](https://udlbook.github.io/udlbook/) | [MIT Press](https://mitpress.mit.edu/9780262048644/understanding-deep-learning/) |
+| Natural Language Processing | Natural Language Processing | [GitHub](https://github.com/jacobeisenstein/gt-nlp-class/tree/master/notes) | [MIT Press](https://mitpress.mit.edu/books/introduction-natural-language-processing), as Introduction to Natural Language Processing |
+| Algorithms for Optimization | Optimisation | [algorithmsbook.com](https://algorithmsbook.com/optimization/) | [MIT Press](https://mitpress.mit.edu/9780262058162/algorithms-for-optimization/) |
+| Algorithms for Decision Making | Decision Making | [algorithmsbook.com](https://algorithmsbook.com/decisionmaking/) | [MIT Press](https://mitpress.mit.edu/9780262047012/algorithms-for-decision-making/) |
+| Reinforcement Learning: An Introduction | Decision Making | [incompleteideas.net](http://incompleteideas.net/book/the-book-2nd.html) | [MIT Press](https://mitpress.mit.edu/9780262039246/reinforcement-learning/) |
+| Algorithms for Validation | Validation | [algorithmsbook.com](https://algorithmsbook.com/validation/) | [MIT Press](https://mitpress.mit.edu/9780262056014/algorithms-for-validation/) |
 
 The covers, in `data/covers`, are those of the authors' pages, made smaller; they belong to their publishers and are not under the MIT License of the package.
 

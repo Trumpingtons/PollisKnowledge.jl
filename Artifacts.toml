@@ -318,6 +318,14 @@ lazy = true
     sha256 = "fe7a6c1b90e96ac91bf99a5d8778700965866ffbb861e2d3bd9a170ec8d0e178"
     url = "https://github.com/Trumpingtons/PollisKnowledge.jl/releases/download/2026-11-13/modelpredictivecontrol-2026-11-13.tar.gz"
 
+[natural_language_processing]
+git-tree-sha1 = "723229c03e28a1f282219f1054d976a704022bf7"
+lazy = true
+
+    [[natural_language_processing.download]]
+    sha256 = "cc2c534fd880ebf8cdaad7ecdfe2cc26848049508474e1cd3d3815cb23c7c92c"
+    url = "https://github.com/Trumpingtons/PollisKnowledge.jl/releases/download/2026-12-15/natural_language_processing-2026-12-15.tar.gz"
+
 [nolimits]
 git-tree-sha1 = "b7b722041e85eeb46672f90d1bb223a03cae7e96"
 lazy = true
@@ -382,6 +390,14 @@ lazy = true
     sha256 = "794ee7e331ee63ceb480d46faaec264a5dddbef95a464189fa819cc4294dca8c"
     url = "https://github.com/Trumpingtons/PollisKnowledge.jl/releases/download/2026-11-12/probabilistic_machine_learning-2026-11-12.tar.gz"
 
+[probabilistic_machine_learning_advanced]
+git-tree-sha1 = "8bcc9b9afa833b73f819c315feb9f6d62833550b"
+lazy = true
+
+    [[probabilistic_machine_learning_advanced.download]]
+    sha256 = "03e1fa6ede274bca91d5c309b9be3dcd57e3d0c1c70315e1a9fd81e97ef5c4af"
+    url = "https://github.com/Trumpingtons/PollisKnowledge.jl/releases/download/2026-12-15/probabilistic_machine_learning_advanced-2026-12-15.tar.gz"
+
 [reactive_message_passing]
 git-tree-sha1 = "f5327c9aa54d52036ed19deeda5cafc38504d566"
 lazy = true
@@ -405,6 +421,14 @@ lazy = true
     [[recurrentlayers.download]]
     sha256 = "3b1ca9d7bcf69fa5084711becca8300cf4afe48fa41958a18dbcdbded7cbd0f8"
     url = "https://github.com/Trumpingtons/PollisKnowledge.jl/releases/download/2026-11-13/recurrentlayers-2026-11-13.tar.gz"
+
+[reinforcement_learning]
+git-tree-sha1 = "6315712778d7348e405fe55082a783d66ab93702"
+lazy = true
+
+    [[reinforcement_learning.download]]
+    sha256 = "52b10dc73898bdf2942fb328895f74baaf6c7bb8c8731c5cc1da822a17af2d6a"
+    url = "https://github.com/Trumpingtons/PollisKnowledge.jl/releases/download/2026-12-15/reinforcement_learning-2026-12-15.tar.gz"
 
 [rxinfer]
 git-tree-sha1 = "07f4625d9aa646c36b8af842d2acc0bbc71a62e1"
@@ -485,3 +509,11 @@ lazy = true
     [[timeseriessurrogates.download]]
     sha256 = "f33398774c6ac5bad9049d5addd05a500ebbd87e4b5f757da5aa4db5deec26da"
     url = "https://github.com/Trumpingtons/PollisKnowledge.jl/releases/download/2026-11-13/timeseriessurrogates-2026-11-13.tar.gz"
+
+[understanding_deep_learning]
+git-tree-sha1 = "2b1c2152718643369e9d589133bd43abe099dbd8"
+lazy = true
+
+    [[understanding_deep_learning.download]]
+    sha256 = "3fe9b9da8520dc79c2b52cb11888b3f0c710af3a39c3fa3d77f96e345a402a5c"
+    url = "https://github.com/Trumpingtons/PollisKnowledge.jl/releases/download/2026-12-15/understanding_deep_learning-2026-12-15.tar.gz"
