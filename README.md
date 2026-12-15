@@ -23,6 +23,8 @@ PK.cover("algorithms_for_decision_making")       # the path of its cover
 | `algorithms_for_decision_making` | Algorithms for Decision Making | Book | Kochenderfer, Wheeler and Wray | CC BY-NC-ND 4.0 | The PDF of its authors, unchanged |
 | `reinforcement_learning` | Reinforcement Learning: An Introduction, Second Edition | Book | Sutton and Barto | CC BY-NC-ND 2.0 | The PDF of its authors, unchanged |
 | `algorithms_for_validation` | Algorithms for Validation | Book | Kochenderfer, Katz, Corso and Moss | CC BY-NC-ND 4.0 | The PDF of its authors, unchanged |
+| `introduction_to_machine_learning_systems` | Introduction to Machine Learning Systems, version 0.8.3 | Book | Reddi | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
+| `scaling_machine_learning_systems` | Scaling Machine Learning Systems, preview, version 0.3.3 | Book | Reddi | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
 | `julia_dynamism_and_performance` | Julia: Dynamism and Performance Reconciled by Design, Proceedings of the ACM on Programming Languages, 2018 | Article | Bezanson, Chen, Chung, Karpinski, Shah, Vitek and Zoubritzky | CC BY 4.0 | The published PDF, unchanged |
 | `julia_subtyping` | Julia Subtyping: A Rational Reconstruction, Proceedings of the ACM on Programming Languages, 2018 | Article | Zappa Nardelli, Belyakova, Pelenitsyn, Chung, Bezanson and Vitek | CC BY 4.0 | The published PDF, unchanged |
 | `julia_in_machine_learning` | Julia Language in Machine Learning: Algorithms, Applications, and Open Issues, Computer Science Review, 2020 | Article | Gao, Mei, Piccialli, Cuomo, Tu and Huo | CC BY-NC-ND 4.0 | The published PDF, unchanged |
@@ -84,7 +86,7 @@ The algorithms of Algorithms for Optimization, Algorithms for Decision Making an
 
 ## The Printed Books
 
-These books are open because their authors made them so. Each is also a printed book, and Pollis shows its cover, as its authors show it on its page, on the shelf of its subject, with its title, edition, authors, publisher and year, the language of its code when it gives its algorithms in code, a link to the authors' page and one to the publisher's, where it is sold:
+These books are open because their authors made them so. Each is also a printed book, or will be, as Scaling Machine Learning Systems, which MIT Press publishes in 2027, and Pollis shows its cover, as its authors show it on its page, on the shelf of its subject, with its title, edition, authors, publisher and year, the language of its code when it gives its algorithms in code, a link to the authors' page and one to the publisher's, where it is sold:
 
 | Book | Shelf | Authors' page | Publisher |
 |---|---|---|---|
@@ -97,6 +99,8 @@ These books are open because their authors made them so. Each is also a printed 
 | Algorithms for Decision Making | Decision Making | [algorithmsbook.com](https://algorithmsbook.com/decisionmaking/) | [MIT Press](https://mitpress.mit.edu/9780262047012/algorithms-for-decision-making/) |
 | Reinforcement Learning: An Introduction | Decision Making | [incompleteideas.net](http://incompleteideas.net/book/the-book-2nd.html) | [MIT Press](https://mitpress.mit.edu/9780262039246/reinforcement-learning/) |
 | Algorithms for Validation | Validation | [algorithmsbook.com](https://algorithmsbook.com/validation/) | [MIT Press](https://mitpress.mit.edu/9780262056014/algorithms-for-validation/) |
+| Introduction to Machine Learning Systems | Machine Learning Systems | [mlsysbook.ai](https://mlsysbook.ai/vol1/) | [MIT Press](https://mitpress.mit.edu/9780262058889/introduction-to-machine-learning-systems/) |
+| Scaling Machine Learning Systems | Machine Learning Systems | [mlsysbook.ai](https://mlsysbook.ai/vol2/) | MIT Press, 2027 |
 
 The covers, in `data/covers`, are those of the authors' pages, made smaller; they belong to their publishers and are not under the MIT License of the package.
 

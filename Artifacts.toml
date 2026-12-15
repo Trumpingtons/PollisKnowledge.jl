@@ -190,6 +190,14 @@ lazy = true
     sha256 = "9198b8b4ccd7a82e5c8763d8f6eaffdd1cdc3503b7b591f44f2ac87436afc73c"
     url = "https://github.com/Trumpingtons/PollisKnowledge.jl/releases/download/2026-11-13/infiniteopt-2026-11-13.tar.gz"
 
+[introduction_to_machine_learning_systems]
+git-tree-sha1 = "67a3c445a2565f759ab73f3b4f861ea044bf5f74"
+lazy = true
+
+    [[introduction_to_machine_learning_systems.download]]
+    sha256 = "329f76ce66bdf4415660def90f668e9440961f418118dc1d7aa84031a18627fc"
+    url = "https://github.com/Trumpingtons/PollisKnowledge.jl/releases/download/2026-12-15/introduction_to_machine_learning_systems-2026-12-15.tar.gz"
+
 [julia_dynamism_and_performance]
 git-tree-sha1 = "277285afa793c1b091aff24b22eb564e9312fa9c"
 lazy = true
@@ -437,6 +445,14 @@ lazy = true
     [[rxinfer.download]]
     sha256 = "e528690f55bc1de24df87d8b0dd8d63b774b6b38840ba65054e3449f44991270"
     url = "https://github.com/Trumpingtons/PollisKnowledge.jl/releases/download/2026-11-13/rxinfer-2026-11-13.tar.gz"
+
+[scaling_machine_learning_systems]
+git-tree-sha1 = "73596897043c378c8faa6fd707ef3dde7dc0ba67"
+lazy = true
+
+    [[scaling_machine_learning_systems.download]]
+    sha256 = "bf9f7b07a857161b87a1031d93a00c336fcebb93118d1834e8a2135742e48ef9"
+    url = "https://github.com/Trumpingtons/PollisKnowledge.jl/releases/download/2026-12-15/scaling_machine_learning_systems-2026-12-15.tar.gz"
 
 [sirus]
 git-tree-sha1 = "d9248fd36fd816e5e56750fa1b9bf214c759c805"
