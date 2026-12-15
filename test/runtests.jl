@@ -9,11 +9,11 @@ const PK = PollisKnowledge
 @testset "PollisKnowledge" begin
 	@testset "Catalogue" begin
 		ids = [entry["id"] for entry in PK.catalogue()]
-		# The four books, then the 56 articles
-		@test ids[1:4] == ["dive_into_deep_learning", "probabilistic_machine_learning", "algorithms_for_optimization",
-			"algorithms_for_decision_making"]
-		@test length(ids) == 60 && allunique(ids)
-		@test [entry["type"] for entry in PK.catalogue()] == [fill("Book", 4); fill("Article", 56)]
+		# The five books, then the 56 articles
+		@test ids[1:5] == ["dive_into_deep_learning", "probabilistic_machine_learning", "algorithms_for_optimization",
+			"algorithms_for_decision_making", "algorithms_for_validation"]
+		@test length(ids) == 61 && allunique(ids)
+		@test [entry["type"] for entry in PK.catalogue()] == [fill("Book", 5); fill("Article", 56)]
 		keys = ["id", "reference", "title", "type", "edition", "authors", "publisher", "year", "subject", "format", "licence", "licence_url", "page", "revision", "size_mb"]
 		@test all(entry -> all(key -> haskey(entry, key), keys), PK.catalogue())
 		@test PK.catalogue_entry("dive_into_deep_learning")["format"] == "markdown"

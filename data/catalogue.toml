@@ -110,6 +110,27 @@ revision = "the PDF of 2026-09-21 linked from the book's page"
 size_mb = 10.8
 
 [[texts]]
+id = "algorithms_for_validation"
+reference = "KKCM2026a"
+title = "Algorithms for Validation"
+type = "Book"
+edition = "First Edition"
+authors = ["Mykel J. Kochenderfer", "Sydney M. Katz", "Anthony L. Corso", "Robert J. Moss"]
+publisher = "MIT Press"
+year = 2026
+subject = ""
+format = "pdf"
+licence = "CC BY-NC-ND 4.0"
+licence_url = "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+page = "https://algorithmsbook.com/validation/"
+cover = "algorithms_for_validation.jpg"
+cover_from = "https://algorithmsbook.com/assets/img/afv-800.jpg"
+hard_copy = "https://mitpress.mit.edu/9780262056014/algorithms-for-validation/"
+download = "https://drive.usercontent.google.com/download?id=1ia_-f26tQKvomfyhtvXa02_0CPWZhxMZ&export=download&confirm=t"
+revision = "the PDF of 2026-07-21 linked from the book's page"
+size_mb = 13.3
+
+[[texts]]
 id = "julia_dynamism_and_performance"
 reference = "BCCKS...2018a"
 title = "Julia: Dynamism and Performance Reconciled by Design"

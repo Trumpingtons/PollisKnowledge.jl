@@ -18,6 +18,7 @@ PK.cover("algorithms_for_decision_making")       # the path of its cover
 | `probabilistic_machine_learning` | Probabilistic Machine Learning: An Introduction, draft of 2025-04-18 | Book | Murphy | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
 | `algorithms_for_optimization` | Algorithms for Optimization, Second Edition, preview | Book | Kochenderfer and Wheeler | CC BY-NC-ND 4.0 | The PDF of its authors, unchanged |
 | `algorithms_for_decision_making` | Algorithms for Decision Making | Book | Kochenderfer, Wheeler and Wray | CC BY-NC-ND 4.0 | The PDF of its authors, unchanged |
+| `algorithms_for_validation` | Algorithms for Validation | Book | Kochenderfer, Katz, Corso and Moss | CC BY-NC-ND 4.0 | The PDF of its authors, unchanged |
 | `julia_dynamism_and_performance` | Julia: Dynamism and Performance Reconciled by Design, Proceedings of the ACM on Programming Languages, 2018 | Article | Bezanson, Chen, Chung, Karpinski, Shah, Vitek and Zoubritzky | CC BY 4.0 | The published PDF, unchanged |
 | `julia_subtyping` | Julia Subtyping: A Rational Reconstruction, Proceedings of the ACM on Programming Languages, 2018 | Article | Zappa Nardelli, Belyakova, Pelenitsyn, Chung, Bezanson and Vitek | CC BY 4.0 | The published PDF, unchanged |
 | `julia_in_machine_learning` | Julia Language in Machine Learning: Algorithms, Applications, and Open Issues, Computer Science Review, 2020 | Article | Gao, Mei, Piccialli, Cuomo, Tu and Huo | CC BY-NC-ND 4.0 | The published PDF, unchanged |
@@ -75,7 +76,7 @@ PK.cover("algorithms_for_decision_making")       # the path of its cover
 | `measurements` | Uncertainty Propagation with Functionally Correlated Quantities, arXiv, version 1 | Article | Giordano | CC BY 4.0 | The arXiv PDF of its authors, unchanged |
 | `recurrentlayers` | Unified Implementations of Recurrent Neural Networks in Multiple Deep Learning Frameworks, arXiv, version 1 | Article | Martinuzzi | CC BY 4.0 | The arXiv PDF of its authors, unchanged |
 
-The algorithms of Algorithms for Optimization and Algorithms for Decision Making are written in Julia. Four of the articles are about Julia: its design, its type system, its use in machine learning and ModelingToolkit; the others are about Julia packages that Pollis uses, as their authors describe them in journals and on arXiv. The catalogue, `data/catalogue.toml`, gives each text's page, source and revision. Each artifact holds `LICENCE.md`, with the text's authors, source, what it changes and its licence.
+The algorithms of Algorithms for Optimization, Algorithms for Decision Making and Algorithms for Validation are written in Julia. Four of the articles are about Julia: its design, its type system, its use in machine learning and ModelingToolkit; the others are about Julia packages that Pollis uses, as their authors describe them in journals and on arXiv. The catalogue, `data/catalogue.toml`, gives each text's page, source and revision. Each artifact holds `LICENCE.md`, with the text's authors, source, what it changes and its licence.
 
 ## The Printed Books
 
@@ -87,6 +88,7 @@ These books are open because their authors made them so. Each is also a printed 
 | Probabilistic Machine Learning: An Introduction | [probml.github.io](https://probml.github.io/pml-book/book1.html) | [MIT Press](https://mitpress.mit.edu/9780262046824/probabilistic-machine-learning/) |
 | Algorithms for Optimization | [algorithmsbook.com](https://algorithmsbook.com/optimization/) | [MIT Press](https://mitpress.mit.edu/9780262058162/algorithms-for-optimization/) |
 | Algorithms for Decision Making | [algorithmsbook.com](https://algorithmsbook.com/decisionmaking/) | [MIT Press](https://mitpress.mit.edu/9780262047012/algorithms-for-decision-making/) |
+| Algorithms for Validation | [algorithmsbook.com](https://algorithmsbook.com/validation/) | [MIT Press](https://mitpress.mit.edu/9780262056014/algorithms-for-validation/) |
 
 The covers, in `data/covers`, are those of the authors' pages, made smaller; they belong to their publishers and are not under the MIT License of the package.
 

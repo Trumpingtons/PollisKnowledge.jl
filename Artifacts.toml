@@ -22,6 +22,14 @@ lazy = true
     sha256 = "4c085904ae7baa2066e7bdd8d80d73f6a03bbbdc685df35c0056def2565fa751"
     url = "https://github.com/Trumpingtons/PollisKnowledge.jl/releases/download/2026-11-12/algorithms_for_optimization-2026-11-12.tar.gz"
 
+[algorithms_for_validation]
+git-tree-sha1 = "2ce173aa09824a649c0368a2bbba21c63a9a51e8"
+lazy = true
+
+    [[algorithms_for_validation.download]]
+    sha256 = "e8f13aa8f4edfc7b088dd9657e5ed2e73e8fb12762fbcc8c6b15ed5fd1fd3095"
+    url = "https://github.com/Trumpingtons/PollisKnowledge.jl/releases/download/2026-12-15/algorithms_for_validation-2026-12-15.tar.gz"
+
 [archmodels]
 git-tree-sha1 = "801955dba1ca886c49f0b7d73d9e67732942c2eb"
 lazy = true
