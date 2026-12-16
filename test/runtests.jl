@@ -9,14 +9,15 @@ const PK = PollisKnowledge
 @testset "PollisKnowledge" begin
 	@testset "Catalogue" begin
 		ids = [entry["id"] for entry in PK.catalogue()]
-		# The eleven books, by their shelves, then the 56 articles
-		@test ids[1:11] == ["probabilistic_machine_learning", "probabilistic_machine_learning_advanced",
+		# The twelve books, by their shelves, then the 56 articles
+		@test ids[1:12] == ["probabilistic_machine_learning", "probabilistic_machine_learning_advanced",
 			"introduction_to_machine_learning_systems", "scaling_machine_learning_systems", "dive_into_deep_learning",
-			"understanding_deep_learning", "natural_language_processing", "algorithms_for_optimization",
-			"algorithms_for_decision_making", "reinforcement_learning", "algorithms_for_validation"]
-		@test length(ids) == 67 && allunique(ids)
-		@test [entry["type"] for entry in PK.catalogue()] == [fill("Book", 11); fill("Article", 56)]
-		books = PK.catalogue()[1:11]
+			"understanding_deep_learning", "natural_language_processing", "speech_and_language_processing",
+			"algorithms_for_optimization", "algorithms_for_decision_making", "reinforcement_learning",
+			"algorithms_for_validation"]
+		@test length(ids) == 68 && allunique(ids)
+		@test [entry["type"] for entry in PK.catalogue()] == [fill("Book", 12); fill("Article", 56)]
+		books = PK.catalogue()[1:12]
 		@test unique(entry["shelf"] for entry in books) == ["Machine Learning", "Deep Learning", "Natural Language Processing",
 			"Optimisation", "Decision Making", "Validation"]
 		@test [entry["id"] for entry in books if get(entry, "code", nothing) == "Julia"] == ["algorithms_for_optimization",
@@ -29,8 +30,13 @@ const PK = PollisKnowledge
 	end
 
 	@testset "Artifacts" begin
-		# Every text has its artifact, and only they have one
-		@test Set(Base.keys(TOML.parsefile(PK.ARTIFACTS_FILE))) == Set(entry["id"] for entry in PK.catalogue())
+		# Every text has its artifact, and only they have one, but a text whose authors keep its rights: it is downloaded
+		# from their site, checked by its SHA-256
+		from_authors = [entry["id"] for entry in PK.catalogue() if PK.from_authors(entry["id"])]
+		@test from_authors == ["speech_and_language_processing"]
+		@test Set(Base.keys(TOML.parsefile(PK.ARTIFACTS_FILE))) == setdiff(Set(entry["id"] for entry in PK.catalogue()), from_authors)
+		@test all(id -> PK.text_hash(id) === nothing && length(PK.catalogue_entry(id)["sha256"]) == 64 &&
+			startswith(PK.catalogue_entry(id)["download"], "https://"), from_authors)
 		# A text converted from its sources comes with its PDF to read, as its authors publish it
 		@test [entry["id"] for entry in PK.catalogue() if haskey(entry, "pdf")] == [entry["id"] for entry in PK.catalogue() if entry["format"] == "markdown"]
 	end
@@ -39,9 +45,10 @@ const PK = PollisKnowledge
 		books = filter(entry -> entry["type"] == "Book", PK.catalogue())
 		@test all(entry -> isfile(PK.cover(entry["id"])), books)
 		@test basename(PK.cover("algorithms_for_decision_making")) == "algorithms_for_decision_making.jpg"
-		# Every book is printed, or will be: Scaling Machine Learning Systems is not printed yet
+		# Every book is printed, but two drafts: Scaling Machine Learning Systems and Speech and Language Processing
 		@test all(entry -> startswith(entry["hard_copy"], "https://"), filter(entry -> haskey(entry, "hard_copy"), books))
-		@test [entry["id"] for entry in books if !haskey(entry, "hard_copy")] == ["scaling_machine_learning_systems"]
+		@test [entry["id"] for entry in books if !haskey(entry, "hard_copy")] == ["scaling_machine_learning_systems",
+			"speech_and_language_processing"]
 		@test PK.cover("manifolds") === nothing
 	end
 

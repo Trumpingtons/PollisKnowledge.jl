@@ -1,6 +1,6 @@
 # PollisKnowledge.jl
 
-Openly licensed texts that [Pollis](https://pollis.org) searches as a collection of its own, the Knowledge Base, so that Ask Pollis can answer from them: books, lecture notes, reports, manuals and other written works. Each text is an artifact of the package, downloaded the first time it is asked for, with its licence. Pollis keeps the passages and the embeddings of a text in its own index, made on the computer with the embedding model chosen there. Pollis's Knowledge Base page (Compose > Knowledge for AI Models > Knowledge Base) switches the texts on and builds the index.
+Openly licensed texts that [Pollis](https://pollis.org) searches as a collection of its own, the Knowledge Base, so that Ask Pollis can answer from them: books, lecture notes, reports, manuals and other written works. Each text is an artifact of the package, downloaded the first time it is asked for, with its licence; a text whose authors keep its rights, and let it be read freely, is downloaded from their site instead, unchanged, and checked by its SHA-256. Pollis keeps the passages and the embeddings of a text in its own index, made on the computer with the embedding model chosen there. Pollis's Knowledge Base page (Compose > Knowledge for AI Models > Knowledge Base) switches the texts on and builds the index.
 
 ```julia
 import PollisKnowledge as PK
@@ -21,6 +21,7 @@ PK.cover("algorithms_for_decision_making")       # the path of its cover
 | `dive_into_deep_learning` | Dive into Deep Learning, release 1.0.3 | Book | Zhang, Lipton, Li and Smola | CC BY-SA 4.0 | Its Markdown sources, one file a section, without code: the text of the PyTorch tabs kept, cross-references and citations in words, figures as their captions; and its PDF, version 2026.12.02, unchanged, to read, not indexed |
 | `understanding_deep_learning` | Understanding Deep Learning, release 5.0.3 | Book | Prince | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
 | `natural_language_processing` | Natural Language Processing, draft of 2018-11-13 | Book | Eisenstein | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
+| `speech_and_language_processing` | Speech and Language Processing, Third Edition, draft of 2026-08-19 | Book | Jurafsky and Martin | All rights reserved | The PDF of its authors, unchanged, downloaded from their site, not part of the package |
 | `algorithms_for_optimization` | Algorithms for Optimization, Second Edition, preview | Book | Kochenderfer and Wheeler | CC BY-NC-ND 4.0 | The PDF of its authors, unchanged |
 | `algorithms_for_decision_making` | Algorithms for Decision Making | Book | Kochenderfer, Wheeler and Wray | CC BY-NC-ND 4.0 | The PDF of its authors, unchanged |
 | `reinforcement_learning` | Reinforcement Learning: An Introduction, Second Edition | Book | Sutton and Barto | CC BY-NC-ND 2.0 | The PDF of its authors, unchanged |
@@ -82,7 +83,7 @@ PK.cover("algorithms_for_decision_making")       # the path of its cover
 | `measurements` | Uncertainty Propagation with Functionally Correlated Quantities, arXiv, version 1 | Article | Giordano | CC BY 4.0 | The arXiv PDF of its authors, unchanged |
 | `recurrentlayers` | Unified Implementations of Recurrent Neural Networks in Multiple Deep Learning Frameworks, arXiv, version 1 | Article | Martinuzzi | CC BY 4.0 | The arXiv PDF of its authors, unchanged |
 
-The algorithms of Algorithms for Optimization, Algorithms for Decision Making and Algorithms for Validation are written in Julia. Four of the articles are about Julia: its design, its type system, its use in machine learning and ModelingToolkit; the others are about Julia packages that Pollis uses, as their authors describe them in journals and on arXiv. The catalogue, `data/catalogue.toml`, gives each text's page, source and revision. Each artifact holds `LICENCE.md`, with the text's authors, source, what it changes and its licence.
+The algorithms of Algorithms for Optimization, Algorithms for Decision Making and Algorithms for Validation are written in Julia. Four of the articles are about Julia: its design, its type system, its use in machine learning and ModelingToolkit; the others are about Julia packages that Pollis uses, as their authors describe them in journals and on arXiv. The catalogue, `data/catalogue.toml`, gives each text's page, source and revision. Each artifact holds `LICENCE.md`, with the text's authors, source, what it changes and its licence, and so does the folder, in the package's scratch space, of a text downloaded from its authors' site.
 
 ## The Printed Books
 
@@ -97,12 +98,13 @@ These books are open because their authors made them so. Each is also a printed 
 | Dive into Deep Learning | Deep Learning | [d2l.ai](https://d2l.ai) | [Cambridge University Press](https://www.cambridge.org/9781009389433) |
 | Understanding Deep Learning | Deep Learning | [udlbook.github.io](https://udlbook.github.io/udlbook/) | [MIT Press](https://mitpress.mit.edu/9780262048644/understanding-deep-learning/) |
 | Natural Language Processing | Natural Language Processing | [GitHub](https://github.com/jacobeisenstein/gt-nlp-class/tree/master/notes) | [MIT Press](https://mitpress.mit.edu/books/introduction-natural-language-processing), as Introduction to Natural Language Processing |
+| Speech and Language Processing | Natural Language Processing | [web.stanford.edu](https://web.stanford.edu/~jurafsky/slp3/) | None for the third edition; the second, Prentice Hall, 2009 |
 | Algorithms for Optimization | Optimisation | [algorithmsbook.com](https://algorithmsbook.com/optimization/) | [MIT Press](https://mitpress.mit.edu/9780262058162/algorithms-for-optimization/) |
 | Algorithms for Decision Making | Decision Making | [algorithmsbook.com](https://algorithmsbook.com/decisionmaking/) | [MIT Press](https://mitpress.mit.edu/9780262047012/algorithms-for-decision-making/) |
 | Reinforcement Learning: An Introduction | Decision Making | [incompleteideas.net](http://incompleteideas.net/book/the-book-2nd.html) | [MIT Press](https://mitpress.mit.edu/9780262039246/reinforcement-learning/) |
 | Algorithms for Validation | Validation | [algorithmsbook.com](https://algorithmsbook.com/validation/) | [MIT Press](https://mitpress.mit.edu/9780262056014/algorithms-for-validation/) |
 
-The covers, in `data/covers`, are those of the authors' pages, made smaller; they belong to their publishers and are not under the MIT License of the package.
+The covers, in `data/covers`, are those of the authors' pages, made smaller, or, for Speech and Language Processing, the title page of its PDF; they belong to their publishers and are not under the MIT License of the package.
 
 ## Licence
 

@@ -180,6 +180,30 @@ revision = "b6e476b5b66453f15d91e6b91118f56489371dc3"
 size_mb = 3.2
 
 [[texts]]
+id = "speech_and_language_processing"
+reference = "JM2024a"
+title = "Speech and Language Processing"
+type = "Book"
+shelf = "Natural Language Processing"
+edition = "Third edition, draft of 2026-08-19"
+authors = ["Daniel Jurafsky", "James H. Martin"]
+publisher = "Online manuscript"
+year = 2026
+subject = ""
+format = "pdf"
+licence = "All rights reserved"
+licence_url = "https://web.stanford.edu/~jurafsky/slp3/"
+page = "https://web.stanford.edu/~jurafsky/slp3/"
+cover = "speech_and_language_processing.jpg"
+cover_from = "https://web.stanford.edu/~jurafsky/slp3/ed3book_aug26.pdf"
+download = "https://web.stanford.edu/~jurafsky/slp3/ed3book_aug26.pdf"
+from_authors = true
+sha256 = "88d0362c3bcb62a0cd09403fb80fd15e778dd53566943912ab1047cda3ff5c79"
+revision = "2026-08-19"
+size_mb = 25.3
+changes = "Not part of PollisKnowledge.jl: its authors keep its rights and let it be read freely, so it is downloaded from their site, unchanged, on this computer, and checked by its SHA-256."
+
+[[texts]]
 id = "algorithms_for_optimization"
 reference = "KW2027a"
 title = "Algorithms for Optimization"
