@@ -67,6 +67,49 @@ revision = "2025-dec-10"
 size_mb = 132.9
 
 [[texts]]
+id = "introduction_to_machine_learning_systems"
+reference = "Red2026a"
+title = "Introduction to Machine Learning Systems"
+type = "Book"
+shelf = "Machine Learning"
+edition = "Version 0.8.3"
+authors = ["Vijay Janapa Reddi"]
+publisher = "MIT Press"
+year = 2026
+subject = ""
+format = "pdf"
+licence = "CC BY-NC-ND 4.0"
+licence_url = "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+page = "https://mlsysbook.ai/vol1/"
+cover = "introduction_to_machine_learning_systems.jpg"
+cover_from = "https://github.com/harvard-edge/cs249r_book/releases/download/vol1-v0.8.3%2Bvol2-v0.3.3/Machine-Learning-Systems-Vol1.pdf"
+hard_copy = "https://mitpress.mit.edu/9780262058889/introduction-to-machine-learning-systems/"
+download = "https://github.com/harvard-edge/cs249r_book/releases/download/vol1-v0.8.3%2Bvol2-v0.3.3/Machine-Learning-Systems-Vol1.pdf"
+revision = "vol1-v0.8.3+vol2-v0.3.3"
+size_mb = 58.0
+
+[[texts]]
+id = "scaling_machine_learning_systems"
+reference = "Red2027a"
+title = "Scaling Machine Learning Systems"
+type = "Book"
+shelf = "Machine Learning"
+edition = "Preview, version 0.3.3"
+authors = ["Vijay Janapa Reddi"]
+publisher = "MIT Press"
+year = 2027
+subject = ""
+format = "pdf"
+licence = "CC BY-NC-ND 4.0"
+licence_url = "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+page = "https://mlsysbook.ai/vol2/"
+cover = "scaling_machine_learning_systems.jpg"
+cover_from = "https://github.com/harvard-edge/cs249r_book/releases/download/vol1-v0.8.3%2Bvol2-v0.3.3/Machine-Learning-Systems-Vol2.pdf"
+download = "https://github.com/harvard-edge/cs249r_book/releases/download/vol1-v0.8.3%2Bvol2-v0.3.3/Machine-Learning-Systems-Vol2.pdf"
+revision = "vol1-v0.8.3+vol2-v0.3.3"
+size_mb = 76.9
+
+[[texts]]
 id = "dive_into_deep_learning"
 reference = "ZLLS2023a"
 title = "Dive into Deep Learning"
@@ -232,49 +275,6 @@ hard_copy = "https://mitpress.mit.edu/9780262056014/algorithms-for-validation/"
 download = "https://drive.usercontent.google.com/download?id=1ia_-f26tQKvomfyhtvXa02_0CPWZhxMZ&export=download&confirm=t"
 revision = "the PDF of 2026-07-21 linked from the book's page"
 size_mb = 13.3
-
-[[texts]]
-id = "introduction_to_machine_learning_systems"
-reference = "Red2026a"
-title = "Introduction to Machine Learning Systems"
-type = "Book"
-shelf = "Machine Learning Systems"
-edition = "Version 0.8.3"
-authors = ["Vijay Janapa Reddi"]
-publisher = "MIT Press"
-year = 2026
-subject = ""
-format = "pdf"
-licence = "CC BY-NC-ND 4.0"
-licence_url = "https://creativecommons.org/licenses/by-nc-nd/4.0/"
-page = "https://mlsysbook.ai/vol1/"
-cover = "introduction_to_machine_learning_systems.jpg"
-cover_from = "https://github.com/harvard-edge/cs249r_book/releases/download/vol1-v0.8.3%2Bvol2-v0.3.3/Machine-Learning-Systems-Vol1.pdf"
-hard_copy = "https://mitpress.mit.edu/9780262058889/introduction-to-machine-learning-systems/"
-download = "https://github.com/harvard-edge/cs249r_book/releases/download/vol1-v0.8.3%2Bvol2-v0.3.3/Machine-Learning-Systems-Vol1.pdf"
-revision = "vol1-v0.8.3+vol2-v0.3.3"
-size_mb = 58.0
-
-[[texts]]
-id = "scaling_machine_learning_systems"
-reference = "Red2027a"
-title = "Scaling Machine Learning Systems"
-type = "Book"
-shelf = "Machine Learning Systems"
-edition = "Preview, version 0.3.3"
-authors = ["Vijay Janapa Reddi"]
-publisher = "MIT Press"
-year = 2027
-subject = ""
-format = "pdf"
-licence = "CC BY-NC-ND 4.0"
-licence_url = "https://creativecommons.org/licenses/by-nc-nd/4.0/"
-page = "https://mlsysbook.ai/vol2/"
-cover = "scaling_machine_learning_systems.jpg"
-cover_from = "https://github.com/harvard-edge/cs249r_book/releases/download/vol1-v0.8.3%2Bvol2-v0.3.3/Machine-Learning-Systems-Vol2.pdf"
-download = "https://github.com/harvard-edge/cs249r_book/releases/download/vol1-v0.8.3%2Bvol2-v0.3.3/Machine-Learning-Systems-Vol2.pdf"
-revision = "vol1-v0.8.3+vol2-v0.3.3"
-size_mb = 76.9
 
 [[texts]]
 id = "julia_dynamism_and_performance"

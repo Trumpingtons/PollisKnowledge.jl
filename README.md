@@ -16,6 +16,8 @@ PK.cover("algorithms_for_decision_making")       # the path of its cover
 |---|---|---|---|---|---|
 | `probabilistic_machine_learning` | Probabilistic Machine Learning: An Introduction, draft of 2025-04-18 | Book | Murphy | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
 | `probabilistic_machine_learning_advanced` | Probabilistic Machine Learning: Advanced Topics, draft of 2025-12-10 | Book | Murphy | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
+| `introduction_to_machine_learning_systems` | Introduction to Machine Learning Systems, version 0.8.3 | Book | Reddi | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
+| `scaling_machine_learning_systems` | Scaling Machine Learning Systems, preview, version 0.3.3 | Book | Reddi | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
 | `dive_into_deep_learning` | Dive into Deep Learning, release 1.0.3 | Book | Zhang, Lipton, Li and Smola | CC BY-SA 4.0 | Its Markdown sources, one file a section, without code: the text of the PyTorch tabs kept, cross-references and citations in words, figures as their captions |
 | `understanding_deep_learning` | Understanding Deep Learning, release 5.0.3 | Book | Prince | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
 | `natural_language_processing` | Natural Language Processing, draft of 2018-11-13 | Book | Eisenstein | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
@@ -23,8 +25,6 @@ PK.cover("algorithms_for_decision_making")       # the path of its cover
 | `algorithms_for_decision_making` | Algorithms for Decision Making | Book | Kochenderfer, Wheeler and Wray | CC BY-NC-ND 4.0 | The PDF of its authors, unchanged |
 | `reinforcement_learning` | Reinforcement Learning: An Introduction, Second Edition | Book | Sutton and Barto | CC BY-NC-ND 2.0 | The PDF of its authors, unchanged |
 | `algorithms_for_validation` | Algorithms for Validation | Book | Kochenderfer, Katz, Corso and Moss | CC BY-NC-ND 4.0 | The PDF of its authors, unchanged |
-| `introduction_to_machine_learning_systems` | Introduction to Machine Learning Systems, version 0.8.3 | Book | Reddi | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
-| `scaling_machine_learning_systems` | Scaling Machine Learning Systems, preview, version 0.3.3 | Book | Reddi | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
 | `julia_dynamism_and_performance` | Julia: Dynamism and Performance Reconciled by Design, Proceedings of the ACM on Programming Languages, 2018 | Article | Bezanson, Chen, Chung, Karpinski, Shah, Vitek and Zoubritzky | CC BY 4.0 | The published PDF, unchanged |
 | `julia_subtyping` | Julia Subtyping: A Rational Reconstruction, Proceedings of the ACM on Programming Languages, 2018 | Article | Zappa Nardelli, Belyakova, Pelenitsyn, Chung, Bezanson and Vitek | CC BY 4.0 | The published PDF, unchanged |
 | `julia_in_machine_learning` | Julia Language in Machine Learning: Algorithms, Applications, and Open Issues, Computer Science Review, 2020 | Article | Gao, Mei, Piccialli, Cuomo, Tu and Huo | CC BY-NC-ND 4.0 | The published PDF, unchanged |
@@ -92,6 +92,8 @@ These books are open because their authors made them so. Each is also a printed 
 |---|---|---|---|
 | Probabilistic Machine Learning: An Introduction | Machine Learning | [probml.github.io](https://probml.github.io/pml-book/book1.html) | [MIT Press](https://mitpress.mit.edu/9780262046824/probabilistic-machine-learning/) |
 | Probabilistic Machine Learning: Advanced Topics | Machine Learning | [probml.github.io](https://probml.github.io/pml-book/book2.html) | [MIT Press](https://mitpress.mit.edu/9780262048439/probabilistic-machine-learning/) |
+| Introduction to Machine Learning Systems | Machine Learning | [mlsysbook.ai](https://mlsysbook.ai/vol1/) | [MIT Press](https://mitpress.mit.edu/9780262058889/introduction-to-machine-learning-systems/) |
+| Scaling Machine Learning Systems | Machine Learning | [mlsysbook.ai](https://mlsysbook.ai/vol2/) | MIT Press, 2027 |
 | Dive into Deep Learning | Deep Learning | [d2l.ai](https://d2l.ai) | [Cambridge University Press](https://www.cambridge.org/9781009389433) |
 | Understanding Deep Learning | Deep Learning | [udlbook.github.io](https://udlbook.github.io/udlbook/) | [MIT Press](https://mitpress.mit.edu/9780262048644/understanding-deep-learning/) |
 | Natural Language Processing | Natural Language Processing | [GitHub](https://github.com/jacobeisenstein/gt-nlp-class/tree/master/notes) | [MIT Press](https://mitpress.mit.edu/books/introduction-natural-language-processing), as Introduction to Natural Language Processing |
@@ -99,8 +101,6 @@ These books are open because their authors made them so. Each is also a printed 
 | Algorithms for Decision Making | Decision Making | [algorithmsbook.com](https://algorithmsbook.com/decisionmaking/) | [MIT Press](https://mitpress.mit.edu/9780262047012/algorithms-for-decision-making/) |
 | Reinforcement Learning: An Introduction | Decision Making | [incompleteideas.net](http://incompleteideas.net/book/the-book-2nd.html) | [MIT Press](https://mitpress.mit.edu/9780262039246/reinforcement-learning/) |
 | Algorithms for Validation | Validation | [algorithmsbook.com](https://algorithmsbook.com/validation/) | [MIT Press](https://mitpress.mit.edu/9780262056014/algorithms-for-validation/) |
-| Introduction to Machine Learning Systems | Machine Learning Systems | [mlsysbook.ai](https://mlsysbook.ai/vol1/) | [MIT Press](https://mitpress.mit.edu/9780262058889/introduction-to-machine-learning-systems/) |
-| Scaling Machine Learning Systems | Machine Learning Systems | [mlsysbook.ai](https://mlsysbook.ai/vol2/) | MIT Press, 2027 |
 
 The covers, in `data/covers`, are those of the authors' pages, made smaller; they belong to their publishers and are not under the MIT License of the package.
 

@@ -10,15 +10,15 @@ const PK = PollisKnowledge
 	@testset "Catalogue" begin
 		ids = [entry["id"] for entry in PK.catalogue()]
 		# The eleven books, by their shelves, then the 56 articles
-		@test ids[1:11] == ["probabilistic_machine_learning", "probabilistic_machine_learning_advanced", "dive_into_deep_learning",
+		@test ids[1:11] == ["probabilistic_machine_learning", "probabilistic_machine_learning_advanced",
+			"introduction_to_machine_learning_systems", "scaling_machine_learning_systems", "dive_into_deep_learning",
 			"understanding_deep_learning", "natural_language_processing", "algorithms_for_optimization",
-			"algorithms_for_decision_making", "reinforcement_learning", "algorithms_for_validation",
-			"introduction_to_machine_learning_systems", "scaling_machine_learning_systems"]
+			"algorithms_for_decision_making", "reinforcement_learning", "algorithms_for_validation"]
 		@test length(ids) == 67 && allunique(ids)
 		@test [entry["type"] for entry in PK.catalogue()] == [fill("Book", 11); fill("Article", 56)]
 		books = PK.catalogue()[1:11]
 		@test unique(entry["shelf"] for entry in books) == ["Machine Learning", "Deep Learning", "Natural Language Processing",
-			"Optimisation", "Decision Making", "Validation", "Machine Learning Systems"]
+			"Optimisation", "Decision Making", "Validation"]
 		@test [entry["id"] for entry in books if get(entry, "code", nothing) == "Julia"] == ["algorithms_for_optimization",
 			"algorithms_for_decision_making", "algorithms_for_validation"]
 		keys = ["id", "reference", "title", "type", "edition", "authors", "publisher", "year", "subject", "format", "licence", "licence_url", "page", "revision", "size_mb"]
