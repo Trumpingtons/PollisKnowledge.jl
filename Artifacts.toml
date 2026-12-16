@@ -95,12 +95,12 @@ lazy = true
     url = "https://github.com/Trumpingtons/PollisKnowledge.jl/releases/download/2026-11-13/distributions-2026-11-13.tar.gz"
 
 [dive_into_deep_learning]
-git-tree-sha1 = "080dfbe4fd384d296196594f4940c38dd980a7c8"
+git-tree-sha1 = "ce13aafa83622bad47bce8d3e1c00b35d4b6604b"
 lazy = true
 
     [[dive_into_deep_learning.download]]
-    sha256 = "f8cd812a566a60e0537545fb92226de532234b3bafbcf27ab7cc16bd707ba4b1"
-    url = "https://github.com/Trumpingtons/PollisKnowledge.jl/releases/download/2026-11-12/dive_into_deep_learning-2026-11-12.tar.gz"
+    sha256 = "e4f339d0eb5d31d248c04899a8e317a5aabaa0528f789b60ada5dfca337e161e"
+    url = "https://github.com/Trumpingtons/PollisKnowledge.jl/releases/download/2026-12-16/dive_into_deep_learning-2026-12-16.tar.gz"
 
 [dynamicalsystems]
 git-tree-sha1 = "8ed57a48b22fb0541d8e804aa8ef778ba8f49534"

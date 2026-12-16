@@ -31,13 +31,17 @@ const PK = PollisKnowledge
 	@testset "Artifacts" begin
 		# Every text has its artifact, and only they have one
 		@test Set(Base.keys(TOML.parsefile(PK.ARTIFACTS_FILE))) == Set(entry["id"] for entry in PK.catalogue())
+		# A text converted from its sources comes with its PDF to read, as its authors publish it
+		@test [entry["id"] for entry in PK.catalogue() if haskey(entry, "pdf")] == [entry["id"] for entry in PK.catalogue() if entry["format"] == "markdown"]
 	end
 
 	@testset "Covers" begin
 		books = filter(entry -> entry["type"] == "Book", PK.catalogue())
 		@test all(entry -> isfile(PK.cover(entry["id"])), books)
 		@test basename(PK.cover("algorithms_for_decision_making")) == "algorithms_for_decision_making.jpg"
-		@test all(entry -> startswith(entry["hard_copy"], "https://"), books)
+		# Every book is printed, or will be: Scaling Machine Learning Systems is not printed yet
+		@test all(entry -> startswith(entry["hard_copy"], "https://"), filter(entry -> haskey(entry, "hard_copy"), books))
+		@test [entry["id"] for entry in books if !haskey(entry, "hard_copy")] == ["scaling_machine_learning_systems"]
 		@test PK.cover("manifolds") === nothing
 	end
 

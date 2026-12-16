@@ -18,7 +18,7 @@ PK.cover("algorithms_for_decision_making")       # the path of its cover
 | `probabilistic_machine_learning_advanced` | Probabilistic Machine Learning: Advanced Topics, draft of 2025-12-10 | Book | Murphy | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
 | `introduction_to_machine_learning_systems` | Introduction to Machine Learning Systems, version 0.8.3 | Book | Reddi | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
 | `scaling_machine_learning_systems` | Scaling Machine Learning Systems, preview, version 0.3.3 | Book | Reddi | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
-| `dive_into_deep_learning` | Dive into Deep Learning, release 1.0.3 | Book | Zhang, Lipton, Li and Smola | CC BY-SA 4.0 | Its Markdown sources, one file a section, without code: the text of the PyTorch tabs kept, cross-references and citations in words, figures as their captions |
+| `dive_into_deep_learning` | Dive into Deep Learning, release 1.0.3 | Book | Zhang, Lipton, Li and Smola | CC BY-SA 4.0 | Its Markdown sources, one file a section, without code: the text of the PyTorch tabs kept, cross-references and citations in words, figures as their captions; and its PDF, version 2026.12.02, unchanged, to read, not indexed |
 | `understanding_deep_learning` | Understanding Deep Learning, release 5.0.3 | Book | Prince | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
 | `natural_language_processing` | Natural Language Processing, draft of 2018-11-13 | Book | Eisenstein | CC BY-NC-ND 4.0 | The PDF of its author, unchanged |
 | `algorithms_for_optimization` | Algorithms for Optimization, Second Edition, preview | Book | Kochenderfer and Wheeler | CC BY-NC-ND 4.0 | The PDF of its authors, unchanged |

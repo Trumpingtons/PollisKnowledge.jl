@@ -12,6 +12,7 @@ PK.catalogue()                                   # the texts
 PK.documents("algorithms_for_decision_making")   # downloads the text once, then lists its documents
 PK.licence("algorithms_for_decision_making")     # its authors, source and licence
 PK.cover("algorithms_for_decision_making")       # the path of its cover
+PK.reading("dive_into_deep_learning")          # the file to read: its PDF, as its authors publish it
 ```
 
 The texts are those whose licence lets them be shared; a text converted from its sources, such as Dive into Deep
@@ -111,6 +112,21 @@ function documents(id)
 	folder = path(id)
 	[(; file = joinpath(folder, entry["file"]), title = entry["title"], kind = entry["kind"])
 	 for entry in TOML.parsefile(joinpath(folder, "contents.toml"))["documents"]]
+end
+
+"""
+	reading(id)
+
+The file to read of the text `id`: the book as its authors publish it, for a text whose documents were converted from
+its sources, such as the PDF of Dive into Deep Learning, which Pollis opens but does not index; otherwise its first
+document. The text is downloaded the first time.
+"""
+function reading(id)
+	folder = path(id)
+	contents = TOML.parsefile(joinpath(folder, "contents.toml"))
+	haskey(contents, "reading") || return first(documents(id))
+	entry = contents["reading"]
+	(; file = joinpath(folder, entry["file"]), title = entry["title"], kind = entry["kind"])
 end
 
 """
